@@ -79,16 +79,16 @@ export default function Services() {
   };
 
   return (
-    <section id="services" className="py-20 bg-portfolio-bg-light">
+    <section id="services" className="py-12 md:py-20 bg-portfolio-bg-light overflow-hidden">
       <div className="container mx-auto px-6">
-        <h2 className="text-3xl font-bold text-center mb-20 text-portfolio-accent">
+        <h2 className="text-3xl font-bold text-center mb-8 md:mb-20 text-portfolio-accent">
           What I Offer
         </h2>
         
-        <div className="relative max-w-4xl mx-auto h-80">
+        <div className="relative max-w-4xl mx-auto h-80 md:h-80 h-96 overflow-hidden">
           <button
             onClick={prevSlide}
-            className="absolute left-4 top-1/2 -translate-y-1/2 z-20 bg-portfolio-accent hover:bg-portfolio-accent-dark rounded-full p-3 transition-all duration-300 shadow-lg hover:shadow-portfolio-glow"
+            className="absolute left-4 bottom-4 md:top-1/2 md:-translate-y-1/2 z-20 bg-portfolio-accent hover:bg-portfolio-accent-dark rounded-full p-3 transition-all duration-300 shadow-lg hover:shadow-portfolio-glow"
           >
             <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -97,7 +97,7 @@ export default function Services() {
 
           <button
             onClick={nextSlide}
-            className="absolute right-4 top-1/2 -translate-y-1/2 z-20 bg-portfolio-accent hover:bg-portfolio-accent-dark rounded-full p-3 transition-all duration-300 shadow-lg hover:shadow-portfolio-glow"
+            className="absolute right-4 bottom-4 md:top-1/2 md:-translate-y-1/2 z-20 bg-portfolio-accent hover:bg-portfolio-accent-dark rounded-full p-3 transition-all duration-300 shadow-lg hover:shadow-portfolio-glow"
           >
             <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -112,20 +112,20 @@ export default function Services() {
               return (
                 <div
                   key={index}
-                  className={`absolute w-80 h-72 bg-portfolio-bg rounded-xl border transition-all duration-500 ease-out ${
+                  className={`absolute w-80 md:h-72 h-80 bg-portfolio-bg rounded-xl border transition-all duration-500 ease-out ${
                     isActive 
-                      ? 'z-10 scale-100 blur-0 opacity-100 border-portfolio-accent shadow-portfolio-glow' 
-                      : 'z-0 scale-95 blur-sm opacity-60 border-gray-800'
+                      ? 'z-10 scale-100 blur-0 opacity-100 border-portfolio-accent/50 shadow-portfolio-glow' 
+                      : 'z-0 scale-95 blur-sm opacity-60 border-gray-800/30'
                   }`}
                   style={{
                     transform: `translateX(${offset * 20}px) translateY(${Math.abs(offset) * 10}px) scale(${isActive ? 1 : 0.95})`,
                   }}
                 >
-                  <div className="p-6 h-full flex flex-col">
-                    <h3 className="text-xl font-semibold mb-4 text-portfolio-accent">
+                  <div className="p-4 md:p-6 h-full flex flex-col">
+                    <h3 className="text-lg md:text-xl font-semibold mb-3 md:mb-4 text-portfolio-accent">
                       {service.title}
                     </h3>
-                    <ul className="list-disc list-inside space-y-3 text-portfolio-text-light text-sm flex-1">
+                    <ul className="list-disc list-inside space-y-2 md:space-y-3 text-portfolio-text-light text-sm md:text-sm flex-1">
                       {service.points.map((point, i) => (
                         <li key={i} className="leading-relaxed">{point}</li>
                       ))}

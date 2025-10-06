@@ -71,7 +71,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="py-16 sm:py-24 bg-portfolio-bg text-portfolio-text px-4 sm:px-8 md:px-16"
+      className="py-12 md:py-16 lg:py-24 bg-portfolio-bg text-portfolio-text px-4 sm:px-8 md:px-16"
     >
       <div className="max-w-7xl mx-auto">
         <h2 className="text-3xl sm:text-4xl font-bold text-center text-portfolio-accent mb-12 animate-fade-in">
@@ -83,14 +83,14 @@ const Projects = () => {
             <div
               key={project.id}
               className="bg-portfolio-bg-light rounded-lg shadow-xl overflow-hidden
-                         border border-portfolio-accent/30 hover:border-portfolio-accent transition duration-300
+                         border border-portfolio-accent/20 hover:border-portfolio-accent/50 transition duration-300
                          transform hover:-translate-y-2 animate-fade-in"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <img
                 src={project.imageUrl}
                 alt={project.title}
-                className="w-full h-48 object-cover border-b border-portfolio-accent/20"
+                className="w-full h-48 object-cover border-b border-portfolio-accent/10"
                 onError={(e) => {
                   (e.target as HTMLImageElement).onerror = null;
                   (e.target as HTMLImageElement).src = `https://placehold.co/600x400/1e1e1e/8e2de2?text=${project.title.replace(/\s/g, '+')}`;

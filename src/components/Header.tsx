@@ -1,6 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 
 const Header = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const toggleMenu = () => {
+    setIsMenuOpen(!isMenuOpen);
+  };
+
+  const closeMenu = () => {
+    setIsMenuOpen(false);
+  };
+
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-portfolio-bg-light/60 backdrop-blur-md py-4">
       <nav className="max-w-7xl mx-auto px-4 flex justify-between items-center text-portfolio-text">
@@ -67,12 +77,84 @@ const Header = () => {
           </li>
         </ul>
 
-        {/* You might want to add a mobile menu/hamburger icon here */}
-        <div className="md:hidden">
-            {/* Placeholder for mobile menu icon, e.g., a simple SVG or icon library */}
-            <svg className="w-8 h-8 text-portfolio-text cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
-        </div>
+        {/* Mobile Menu Button */}
+        <button 
+          className="md:hidden"
+          onClick={toggleMenu}
+        >
+          <svg className="w-8 h-8 text-portfolio-text cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+          </svg>
+        </button>
       </nav>
+
+      {/* Mobile Menu */}
+      {isMenuOpen && (
+        <div className="md:hidden bg-portfolio-bg-light/95 backdrop-blur-md">
+          <ul className="px-4 py-4 space-y-4">
+            <li>
+              <a
+                href="#home"
+                className="relative block text-lg font-medium text-portfolio-text hover:text-portfolio-accent active:text-portfolio-accent transition-colors group"
+                onClick={closeMenu}
+              >
+                Home
+                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-portfolio-accent transform scale-x-0 group-hover:scale-x-100 group-active:scale-x-100 transition-transform duration-300 ease-out"></span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#about"
+                className="relative block text-lg font-medium text-portfolio-text hover:text-portfolio-accent active:text-portfolio-accent transition-colors group"
+                onClick={closeMenu}
+              >
+                About
+                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-portfolio-accent transform scale-x-0 group-hover:scale-x-100 group-active:scale-x-100 transition-transform duration-300 ease-out"></span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#services"
+                className="relative block text-lg font-medium text-portfolio-text hover:text-portfolio-accent active:text-portfolio-accent transition-colors group"
+                onClick={closeMenu}
+              >
+                Services
+                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-portfolio-accent transform scale-x-0 group-hover:scale-x-100 group-active:scale-x-100 transition-transform duration-300 ease-out"></span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#projects"
+                className="relative block text-lg font-medium text-portfolio-text hover:text-portfolio-accent active:text-portfolio-accent transition-colors group"
+                onClick={closeMenu}
+              >
+                Projects
+                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-portfolio-accent transform scale-x-0 group-hover:scale-x-100 group-active:scale-x-100 transition-transform duration-300 ease-out"></span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#skills"
+                className="relative block text-lg font-medium text-portfolio-text hover:text-portfolio-accent active:text-portfolio-accent transition-colors group"
+                onClick={closeMenu}
+              >
+                Skills
+                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-portfolio-accent transform scale-x-0 group-hover:scale-x-100 group-active:scale-x-100 transition-transform duration-300 ease-out"></span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                className="relative block text-lg font-medium text-portfolio-text hover:text-portfolio-accent active:text-portfolio-accent transition-colors group"
+                onClick={closeMenu}
+              >
+                Contact
+                <span className="absolute bottom-0 left-0 w-full h-0.5 bg-portfolio-accent transform scale-x-0 group-hover:scale-x-100 group-active:scale-x-100 transition-transform duration-300 ease-out"></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      )}
     </header>
   );
 };

@@ -38,24 +38,24 @@ const About = () => {
           </div>
 
           {/* Right Column - Stats/Highlights */}
-          <div className="md:w-2/5 grid grid-cols-1 sm:grid-cols-2 gap-6 animate-fade-in delay-200">
+          <div className="md:w-2/5 grid grid-cols-2 gap-6 animate-fade-in delay-200">
             {/* Experience Card */}
-            <div className="bg-gray-800 p-6 rounded-lg shadow-xl border border-portfolio-accent/30 hover:border-portfolio-accent transition duration-300">
+            <div className="bg-gray-800 p-6 rounded-lg shadow-xl border border-portfolio-accent/30 md:hover:border-portfolio-accent transition duration-300">
               <h3 className="text-3xl font-bold text-portfolio-accent mb-2">6+</h3>
               <p className="text-portfolio-text-light">Participated in Dev Challenges</p>
             </div>
             {/* Projects Card */}
-            <div className="bg-gray-800 p-6 rounded-lg shadow-xl border border-portfolio-accent/30 hover:border-portfolio-accent transition duration-300">
+            <div className="bg-gray-800 p-6 rounded-lg shadow-xl border border-portfolio-accent/30 md:hover:border-portfolio-accent transition duration-300">
               <h3 className="text-3xl font-bold text-portfolio-accent mb-2">7+</h3>
               <p className="text-portfolio-text-light">Completed Projects</p>
             </div>
             {/* Technologies Card */}
-            <div className="bg-gray-800 p-6 rounded-lg shadow-xl border border-portfolio-accent/30 hover:border-portfolio-accent transition duration-300">
+            <div className="bg-gray-800 p-6 rounded-lg shadow-xl border border-portfolio-accent/30 md:hover:border-portfolio-accent transition duration-300">
               <h3 className="text-3xl font-bold text-portfolio-accent mb-2">10+</h3>
               <p className="text-portfolio-text-light">Technologies Mastered</p>
             </div>
             {/* Clients/Happy Users Card (Adjust as needed) */}
-            <div className="bg-gray-800 p-6 rounded-lg shadow-xl border border-portfolio-accent/30 hover:border-portfolio-accent transition duration-300">
+            <div className="bg-gray-800 p-6 rounded-lg shadow-xl border border-portfolio-accent/30 md:hover:border-portfolio-accent transition duration-300">
               <h3 className="text-3xl font-bold text-portfolio-accent mb-2">5+</h3>
               <p className="text-portfolio-text-light">Open Source Contributions</p>
             </div>
