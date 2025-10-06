@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Define your custom CSS variables here in HSL format */
+:root {
+  /* Portfolio Colors - Fine-tuned for closer match to design */
+  --portfolio-bg: 240 10% 5%;          /* Deeper, almost black background */
+  --portfolio-bg-light: 240 10% 8%;   /* Darker background for cards/sections */
+  --portfolio-text: 0 0% 98%;         /* Near-white text */
+  --portfolio-text-light: 240 5% 75%; /* Slightly brighter light text for descriptions */
+  --portfolio-accent: 270 100% 70%;    /* Your vibrant purple accent #cc66ff */
+  --portfolio-accent-dark: 270 90% 60%; /* Darker accent for hover states, derived from new accent */
+
+  /* RGB equivalent for --portfolio-accent for use in rgba() functions */
+  --portfolio-accent-rgb: 204, 102, 255; /* RGB for #cc66ff */
+
+  /* General UI Colors (standard Shadcn/UI defaults, adjust if needed) */
+  --border: 214.3 31.6% 91.4%;
+  --input: 214.3 31.6% 91.4%;
+  --ring: 222.2 47.4% 11.2%;
+  --background: 222.2 47.4% 11.2%;
+  --foreground: 210 40% 98%;
+
+  --primary: 210 40% 98%;
+  --primary-foreground: 222.2 47.4% 11.2%;
+
+  --secondary: 217.2 32.6% 17.5%;
+  --secondary-foreground: 210 40% 98%;
+
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+
+  --muted: 217.2 32.6% 17.5%;
+  --muted-foreground: 215 20.2% 65.1%;
+
+  --accent: 217.2 32.6% 17.5%;
+  --accent-foreground: 210 40% 98%;
+
+  --popover: 222.2 47.4% 11.2%;
+  --popover-foreground: 210 40% 98%;
+
+  --card: 222.2 47.4% 11.2%;
+  --card-foreground: 210 40% 98%;
+
+  /* Sidebar Colors (as defined in your config) */
+  --sidebar-background: 220 20% 8%;
+  --sidebar-foreground: 0 0% 90%;
+  --sidebar-primary: 271 75% 54%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 271 75% 54%;
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-border: 214.3 31.6% 91.4%;
+  --sidebar-ring: 222.2 47.4% 11.2%;
+
+  /* Radius for rounded corners */
+  --radius: 0.5rem;
+
+  /* Custom variable for text glow (used in Hero) */
+  --text-glow-color: hsl(var(--portfolio-accent) / 0.7);
+}
+
+/* Enable smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Basic body styling to ensure dark background and default font */
+body {
+  background-color: hsl(var(--portfolio-bg));
+  color: hsl(var(--portfolio-text));
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  line-height: 1.5;
+}
